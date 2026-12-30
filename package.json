@@ -84,7 +84,7 @@
 			"optional": false
 		}
 	},
-	"packageManager": "pnpm@11.3.0",
+	"packageManager": "pnpm@11.29.2",
 	"publishConfig": {
 		"access": "public",
 		"registry": "https://registry.npmjs.org"
